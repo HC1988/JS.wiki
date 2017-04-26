@@ -222,4 +222,6 @@ Array.prototype.map.call(str,function(a){
 
 最下面的文章想说的就是让我们用更简洁的语法（比如内置函数）遍历数组，从而消除循环结构。
 
-参考文档：[JavaScript 中的遍历](http://blog.percymong.com/2017/03/14/javascript-traversal/)
+参考文档：
+1. [JavaScript 中的遍历](http://blog.percymong.com/2017/03/14/javascript-traversal/)
+2. [无循环 JavaScript](https://zhuanlan.zhihu.com/p/25370825)
